@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated CAF-Net manuscript."
+title: "CAF-Net: Confidence-Adaptive Dual-CNN Fusion for Automated Garbage Classification"
+type: software
+authors:
+  - family-names: Sugianto
+    given-names: Agus
+  - family-names: Prasetyo
+    given-names: Yuli Adam
+  - family-names: Lubis
+    given-names: Muharman
+year: 2026
+repository-code: "https://github.com/<YOUR_GITHUB_USERNAME>/CAF-Net-Garbage-Classification"
