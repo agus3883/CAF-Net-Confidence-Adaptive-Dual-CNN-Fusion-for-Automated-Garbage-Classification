@@ -1,0 +1,7 @@
+Statistic,Value
+Mean alpha_M,0.49364805
+Mean alpha_R,0.50635195
+Median alpha_M,0.49997723
+Median alpha_R,0.50002277
+MobileNetV2-dominant samples,405.0
+ResNet50-dominant samples,798.0

@@ -1,0 +1,32 @@
+EVIDENCE AUDIT: CAF-Net, 3 Nov 2026. This is a re-analysis of existing fixed-seed-42 test probabilities, NOT new training.
+N = 1226 All label alignments identical: True
+METRICS M correct 1059 accuracy 86.3785 macro_f1 84.2645
+METRICS R correct 1046 accuracy 85.3181 macro_f1 84.4113
+METRICS Equal correct 1074 accuracy 87.602 macro_f1 86.2835
+METRICS CAF correct 1073 accuracy 87.5204 macro_f1 86.1481
+COMPLEMENTARITY both correct 978 only_M_correct 81 only_R_correct 68 both_wrong 99
+ORACLE upper bound accuracy, any expert correct 91.925
+EXPERT disagree total 199
+DISAGREEMENT Equal correct 96
+DISAGREEMENT CAF correct 95
+PAIRED_Equal_vs_CAF equal_only_correct 3 caf_only_correct 2 both_correct 1071 both_wrong 150 pred_change 6
+PAIR McNemar exact two-sided p 1
+PAIRED BOOTSTRAP (5000 resamples, seed 20261103, CAF minus Equal), accuracy pp observed -0.08157 95pctCI [-0.4894, 0.2447]
+PAIRED BOOTSTRAP macro_f1 pp observed -0.13534 95pctCI [-0.5785, 0.2175]
+ADAPTIVE weight mobile mean 0.493648 std 0.048758 min 0.245143 max 0.742941 q05q50q95 [0.407689, 0.499977, 0.57176]
+CALIBRATION M ECE15_BINS 0.070478 multiclass_Brier 0.212548 NLL 0.539115
+CALIBRATION R ECE15_BINS 0.093176 multiclass_Brier 0.253342 NLL 0.795826
+CALIBRATION Equal ECE15_BINS 0.031915 multiclass_Brier 0.18414 NLL 0.467978
+CALIBRATION CAF ECE15_BINS 0.035693 multiclass_Brier 0.185177 NLL 0.470779
+ENTROPY_QUARTILE M 1 n 307 entropy bounds [0.0, 0.0002] accuracy_pct 100.0
+ENTROPY_QUARTILE M 2 n 306 entropy bounds [0.0002, 0.0057] accuracy_pct 97.712
+ENTROPY_QUARTILE M 3 n 306 entropy bounds [0.0057, 0.0969] accuracy_pct 91.503
+ENTROPY_QUARTILE M 4 n 307 entropy bounds [0.0969, 0.8312] accuracy_pct 56.352
+ENTROPY_QUARTILE R 1 n 307 entropy bounds [0.0, 0.0] accuracy_pct 99.349
+ENTROPY_QUARTILE R 2 n 306 entropy bounds [0.0, 0.0017] accuracy_pct 95.752
+ENTROPY_QUARTILE R 3 n 306 entropy bounds [0.0017, 0.0664] accuracy_pct 86.601
+ENTROPY_QUARTILE R 4 n 307 entropy bounds [0.0664, 0.672] accuracy_pct 59.609
+MANIFEST columns ['filepath', 'label', 'split', 'label_id'] rows 12259
+MANIFEST path column filepath unique 12259 duplicates 0
+MANIFEST split counts {'train': 9807, 'val': 1226, 'test': 1226}
+LIMITATIONS: only seed42 cached predictions supplied; repeated training unavailable. No full CAF/equal latency benchmarking. No paired robustness for dual fusion. Do not label those as completed.

@@ -1,0 +1,14 @@
+measure,value,unit
+accuracy_difference_CAF_minus_equal,-0.0816,percentage_points
+accuracy_CI_lower,-0.4894,percentage_points
+accuracy_CI_upper,0.2447,percentage_points
+macro_F1_difference_CAF_minus_equal,-0.1353,percentage_points
+macro_F1_CI_lower,-0.5785,percentage_points
+macro_F1_CI_upper,0.2175,percentage_points
+bootstrap_resamples,5000,count
+bootstrap_seed,20261103,seed
+equal_only_correct,3,count
+CAF_only_correct,2,count
+different_predictions,6,count
+test_N,1226,count
+McNemar_p,1.0,p_value

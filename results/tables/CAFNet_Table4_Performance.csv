@@ -1,0 +1,5 @@
+Method,Accuracy,Macro Precision,Macro Recall,Macro-F1,Weighted-F1
+MobileNetV2,86.38,84.65,84.03,84.26,86.34
+ResNet50,85.32,84.84,84.13,84.41,85.29
+Equal Probability Fusion,87.6,86.77,85.94,86.28,87.51
+CAF-Net,87.52,86.57,85.85,86.15,87.44

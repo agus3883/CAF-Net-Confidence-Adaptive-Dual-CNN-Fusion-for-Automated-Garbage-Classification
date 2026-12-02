@@ -1,0 +1,5 @@
+method,ECE_15_bins,multiclass_Brier,NLL
+MobileNetV2,0.07048,0.21255,0.53912
+ResNet50,0.09318,0.25334,0.79583
+Equal fusion,0.03192,0.18414,0.46798
+CAF-Net,0.03569,0.18518,0.47078

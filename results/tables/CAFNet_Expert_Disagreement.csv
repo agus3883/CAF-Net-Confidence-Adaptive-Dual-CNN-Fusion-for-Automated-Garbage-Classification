@@ -1,0 +1,8 @@
+Measure,Count
+Total test samples,1226
+Expert disagreements,199
+MobileNetV2 uniquely correct,81
+ResNet50 uniquely correct,68
+Equal fusion correct on disagreements,96
+CAF-Net correct on disagreements,95
+Higher-confidence expert correct,92
